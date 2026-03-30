@@ -1,0 +1,28 @@
+# Môi trường và Bảo mật
+.env
+.env.testing
+
+# Logs
+logs/
+*.log
+
+# Nén và Tạm thời
+*.zip
+*.tar.gz
+*.rar
+tmp/
+temp/
+
+# IDE và OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependencies (khi cài Composer/NodeJS sau này)
+vendor/
+node_modules/
+
+# Files backup
+*.backup.*
+*.bak

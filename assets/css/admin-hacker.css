@@ -1,0 +1,114 @@
+/*
+ * Admin Hacker / Cyberpunk Theme Overrides
+ * Syncs the Admin Dashboard with the Underground Homepage
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;700;900&display=swap');
+
+:root {
+    /* Override core theme tokens with Hacker Gold */
+    --bg-dark: #000000;
+    --bg-darker: #020202;
+    --bg-card: #050505;
+    
+    --primary: #FFD700;    /* Neon Gold */
+    --secondary: #a16207;  /* Deep Gold */
+    
+    --text-primary: #ffffff;
+    --text-secondary: #94a3b8;
+    --border-color: rgba(255, 215, 0, 0.2); /* Dim Gold border */
+    
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --info: #3b82f6;
+    
+    --gold-glow: 0 0 10px rgba(255, 215, 0, 0.3), 0 0 20px rgba(255, 215, 0, 0.1);
+}
+
+/* Global Font Sync */
+body {
+    background: var(--bg-dark);
+    font-family: 'Fira Code', monospace;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Base CRT / Scanline Effect Overlay */
+body::after {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 9999;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+    opacity: 0.15;
+}
+
+/* Sidebar Specific */
+.sidebar {
+    background: rgba(5, 5, 5, 0.95);
+    border-right: 1px solid var(--primary);
+    box-shadow: 2px 0 15px rgba(255, 215, 0, 0.1);
+}
+
+.sidebar-header {
+    background: rgba(255, 215, 0, 0.05);
+}
+
+.sidebar-header h3 {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.sidebar ul li a {
+    font-family: 'Fira Code', monospace;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* Cards & Stats */
+.card, .stat-card {
+    background: #050505;
+    border: 1px solid var(--border-color);
+    box-shadow: none;
+}
+
+.card:hover, .stat-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--gold-glow);
+    transform: translateY(-2px);
+}
+
+/* Buttons */
+.btn-primary {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    font-family: 'Fira Code', monospace;
+    border-radius: 4px; /* Harder edges for tech feel */
+}
+
+.btn-primary:hover {
+    background: var(--primary);
+    color: #000;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.page-header h2 {
+    color: var(--primary);
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+}
+
+/* Table overrides */
+.table thead th {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--primary);
+    background: rgba(255, 215, 0, 0.05);
+}
